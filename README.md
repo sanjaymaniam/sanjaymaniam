@@ -26,3 +26,4 @@ Writing and notes live at **[sanjaymaniam.com](https://sanjaymaniam.com)**.
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sanjaysubramaniam99@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjaymaniam)
 [![X](https://img.shields.io/badge/@sanjaymaniam-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/sanjaymaniam)
+
