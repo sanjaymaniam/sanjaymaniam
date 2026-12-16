@@ -1,18 +1,18 @@
-# Hey, I'm Sanjay 👋
+# Hey, I'm Sanjay Subramaniam
 
-Software engineer in Bangalore building distributed backend systems and cloud infrastructure. Currently **Member of Technical Staff 3** at **Omnissa** (VMware EUC), previously 3+ years at **Zoho** on **Trident**.
+Software engineer building distributed backend systems and cloud infrastructure. 
+Currently **Member of Technical Staff 3** at **Omnissa** (VMware EUC), previously 3+ years at **Zoho** on **Trident**.
 
-Writing and notes live at **[sanjaymaniam.com](https://sanjaymaniam.com)**.
+I like to build tools in my free time. Writing and technical notes live at **[sanjaymaniam.com](https://sanjaymaniam.com)**.
 
-### Noteworthy Projects
+### Projects
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[falarmy](https://github.com/sanjaymaniam/falarmy)** | `Kotlin`, `Jetpack Compose` | 100% offline Android alarm app with chained missions (Math, Step Count, NFC) and wake-up checks. |
-| **[mini-ingestion](https://github.com/sanjaymaniam/mini-ingestion)** | `C#`, `Kafka`, `Avro`, `OpenSearch` | Minimal end-to-end event streaming pipeline with Avro Schema Registry and OpenSearch indexing. |
+| **[falarmy](https://github.com/sanjaymaniam/falarmy)** | `Kotlin`, `Jetpack Compose` | Free and open-source Alarmy alternative with mission based alarms (Math, Step Count, NFC) and wake-up checks. |
+| **[mini-ingestion](https://github.com/sanjaymaniam/mini-ingestion)** | `C#`, `Kafka`, `Avro`, `OpenSearch` | Toy project for an end-to-end event streaming pipeline with Avro Schema Registry and OpenSearch indexing. |
 | **[ticktick-tools](https://github.com/sanjaymaniam/ticktick-tools)** | `Python`, `Calibre` | macOS CLI that compiles unread TickTick articles into EPUB digests and syncs them to Kindle. |
 | **[sanjaymaniam.com](https://github.com/sanjaymaniam/sanjaymaniam.com)** | `TypeScript`, `Next.js` | Personal site for longform essays and technical distillations. |
-| **[OpenKindlerWeb](https://github.com/sanjaymaniam/OpenKindlerWeb)** | `Python`, `Django` | Minimal web app to extract and curate Kindle highlights. |
 
 ### Skills
 
