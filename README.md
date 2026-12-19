@@ -1,9 +1,14 @@
 # Hey, I'm Sanjay Subramaniam
 
-Software engineer building distributed backend systems and cloud infrastructure. 
-Currently **Member of Technical Staff 3** at **Omnissa** (VMware EUC), previously 3+ years at **Zoho** on **Trident**.
+Engineer with 5+ years of experience interchanging scalable backend services, distributed data pipelines, and secure cloud infrastructure for enterprise platforms. Currently, as a Member of Technical Staff 3 at Omnissa / VMWare EUC, I design and build backend infrastructure that manages millions of devices globally. 
 
-I like to build tools in my free time. Writing and technical notes live at **[sanjaymaniam.com](https://sanjaymaniam.com)**.
+My work involves distributed resource delivery, data integrity, asynchronous messaging (Kafka/MSMQ), and building observability pipelines (OpenSearch, AVRO schemas) to ensure high availability and SaaS reliability.
+
+Focus areas: Distributed Systems, System Architecture, Backend Development, Microservices, Cloud Security, C#, .NET Core, Golang, AWS, OpenSearch, SQL.
+
+I like to build tools in my free time.
+
+Writing and technical notes live at **[sanjaymaniam.com](https://sanjaymaniam.com)**.
 
 ### Projects
 
