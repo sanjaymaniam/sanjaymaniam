@@ -1,6 +1,6 @@
 # Hey, I'm Sanjay Subramaniam
 
-Engineer with 5+ years of experience interchanging scalable backend services, distributed data pipelines, and secure cloud infrastructure for enterprise platforms. Currently, as a Member of Technical Staff 3 at Omnissa / VMWare EUC, I design and build backend infrastructure that manages millions of devices globally. 
+Engineer with 5+ years of experience building scalable backend services, distributed data pipelines, and secure cloud infrastructure for enterprise platforms. Currently, as a Member of Technical Staff 3 at Omnissa / VMWare EUC, I design and build backend infrastructure that manages millions of devices globally. 
 
 My work involves distributed resource delivery, data integrity, asynchronous messaging (Kafka/MSMQ), and building observability pipelines (OpenSearch, AVRO schemas) to ensure high availability and SaaS reliability.
 
