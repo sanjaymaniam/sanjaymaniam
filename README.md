@@ -1,13 +1,12 @@
 # Hey, I'm Sanjay Subramaniam 👋
 
-I'm an engineer / AI operator with 5+ years of experience building scalable backend services, distributed data pipelines, and secure cloud infrastructure for enterprise platforms.
+I'm an engineer (read: AI operator) with 5+ years of experience building scalable backend services, distributed data pipelines, and secure cloud infrastructure for enterprise platforms.
 
-In my current role at Omnissa / VMware End User Computing / AirWatch, I design and build backend infrastructure that manages millions of devices globally.
-
-My work involves distributed resource delivery, data integrity, asynchronous messaging (Kafka/MSMQ), and building observability pipelines (OpenSearch, AVRO schemas) to ensure high availability and SaaS reliability. I like to build tools in my free time.
+In my current role, I design and build backend infrastructure that manages millions of devices globally. My work involves distributed resource delivery, data integrity, asynchronous messaging (Kafka/MSMQ), and building observability pipelines (OpenSearch, AVRO schemas) to ensure high availability and SaaS reliability.
 
 Interests: Distributed Systems, System Architecture, Backend Development, Microservices, Cloud Security, C#, .NET Core, Golang, AWS, OpenSearch, SQL.
 
+I like to build tools in my free time.
 Writing and technical notes live at **[sanjaymaniam.com](https://sanjaymaniam.com)**.
 
 ### Skills
