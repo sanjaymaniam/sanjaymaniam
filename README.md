@@ -2,7 +2,7 @@
 
 I'm an engineer with 5+ years of experience building scalable backend services, distributed data pipelines, and secure cloud infrastructure for enterprise platforms.
 
-In my current role, I design and build backend infrastructure that manages millions of devices globally. My work involves distributed resource delivery, data integrity, asynchronous messaging (Kafka/MSMQ), and building observability pipelines (OpenSearch, AVRO schemas) to ensure high availability and SaaS reliability.
+In my current role at Omnissa (VMware EUC), I design and build backend infrastructure that manages millions of devices globally. My work involves distributed resource delivery, data integrity, asynchronous messaging (Kafka/MSMQ), and building observability pipelines (OpenSearch, AVRO schemas) to ensure high availability and SaaS reliability.
 
 Interests: Distributed Systems, System Architecture, Backend Development, Microservices, Cloud Security, C#, .NET Core, Golang, AWS, OpenSearch, SQL.
 
