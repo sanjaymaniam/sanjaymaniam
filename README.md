@@ -8,7 +8,7 @@ Interests: Distributed Systems, System Architecture, Backend Development, Micros
 
 Writing and technical notes live at **[sanjaymaniam.com](https://sanjaymaniam.com)**.
 
-I like to build nifty tools in my free time, some of which are pinned below.
+I like to build nifty tools in my free time.
 
 ### Skills
 
