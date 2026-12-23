@@ -10,6 +10,17 @@ Writing and technical notes live at **[sanjaymaniam.com](https://sanjaymaniam.co
 
 I like to build nifty tools in my free time.
 
+### Noteworthy Projects
+
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| **[mini-ingestion](https://github.com/sanjaymaniam/mini-ingestion)** | `C#`, `Kafka`, `Avro`, `OpenSearch` | Minimal end-to-end event streaming pipeline with Avro Schema Registry and OpenSearch indexing. |
+| **[falarmy](https://github.com/sanjaymaniam/falarmy)** | `Kotlin`, `Jetpack Compose` | 100% offline Android alarm app with chained missions (Math, Step Count, NFC) and wake-up checks. |
+| **[codemonke](https://github.com/sanjaymaniam/codemonke)** | `TypeScript`, `React`, `Vite` | Tactile Go typing trainer built on 55 complete, runnable Go by Example programs. |
+| **[c25k](https://github.com/AtlasProds/c25k)** | `Kotlin`, `Wear OS` | Wear OS companion app for the Couch to 5K running program. |
+| **[kindler](https://github.com/sanjaymaniam/kindler)** | `Python` | CLI utility to extract and organize Kindle `My Clippings.txt` highlights. |
+| **[noobNet](https://github.com/sanjaymaniam/noobNet)** | `C++` | Basic deep learning framework built from scratch to learn the fundamentals. |
+
 ### Skills
 
 - **Languages**: `C#`, `Go`, `Python`, `TypeScript`, `Kotlin`, `SQL`
