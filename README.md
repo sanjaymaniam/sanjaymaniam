@@ -6,7 +6,7 @@ At Omnissa (VMware EUC), I work on the backend infrastructure that manages milli
 
 Outside of work, I write essays and technical notes at **[sanjaymaniam.com](https://sanjaymaniam.com)** and build small tools in my free time.
 
-### Noteworthy Projects
+### Some of my projects
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
