@@ -1,14 +1,10 @@
 # Hey, I'm Sanjay Subramaniam 👋
 
-I'm an engineer with 5+ years of experience building scalable backend services, distributed data pipelines, and secure cloud infrastructure for enterprise platforms.
+I'm a backend engineer with 5+ years of experience building distributed systems, data pipelines, and cloud infrastructure for enterprise platforms.
 
-In my current role at Omnissa (VMware EUC), I design and build backend infrastructure that manages millions of devices globally. My work involves distributed resource delivery, data integrity, asynchronous messaging (Kafka/MSMQ), and building observability pipelines (OpenSearch, AVRO schemas) to ensure high availability and SaaS reliability.
+At Omnissa (VMware EUC), I work on the backend infrastructure that manages millions of devices globally - covering distributed resource delivery, data integrity, asynchronous messaging (`Kafka`, `MSMQ`), and observability pipelines (`OpenSearch`, `Avro`).
 
-Interests: Distributed Systems, System Architecture, Backend Development, Microservices, Cloud Security, C#, .NET Core, Golang, AWS, OpenSearch, SQL.
-
-Writing and technical notes live at **[sanjaymaniam.com](https://sanjaymaniam.com)**.
-
-I like to build nifty tools in my free time.
+Outside of work, I write essays and technical notes at **[sanjaymaniam.com](https://sanjaymaniam.com)** and build small tools in my free time.
 
 ### Noteworthy Projects
 
@@ -33,4 +29,3 @@ I like to build nifty tools in my free time.
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sanjaysubramaniam99@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjaymaniam)
 [![X](https://img.shields.io/badge/@sanjaymaniam-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/sanjaymaniam)
-
